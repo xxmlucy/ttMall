@@ -1,0 +1,13 @@
+# Go
+*.exe
+*.test
+*.out
+/bin/
+vendor/
+
+# IDE
+/.idea/
+/.vscode/
+
+# macOS
+.DS_Store
